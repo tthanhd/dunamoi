@@ -1,0 +1,17 @@
+{
+  "name": "shipping-carrier-manager",
+  "version": "1.0.0",
+  "description": "Multi-carrier shipping management system using Adapter and Factory pattern",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
+
